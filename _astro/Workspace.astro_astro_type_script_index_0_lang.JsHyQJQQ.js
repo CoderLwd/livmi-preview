@@ -1,0 +1,1 @@
+import{t}from"./onPage.0Anjgr_C.js";t(`[data-workspace]`,t=>{let e=t.querySelectorAll(`button`),n=t.querySelectorAll(`article`),r=t.querySelector(`.row`);if(!r||!e.length||e.length!==n.length)return;let i=t=>{n.forEach((e,n)=>{e.hidden=n!==t}),e.forEach((e,n)=>e.setAttribute(`aria-pressed`,String(n===t)))};e.forEach((t,e)=>t.addEventListener(`click`,()=>i(e))),i(0),r.hidden=!1});

@@ -1,0 +1,1 @@
+var e=new AbortController;document.addEventListener(`astro:before-swap`,()=>{e.abort(),e=new AbortController});function t(t,n){let r=()=>{for(let r of document.querySelectorAll(t))n(r,e.signal)};document.addEventListener(`astro:after-swap`,r),r()}export{t};
